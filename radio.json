@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "na_countries": ["US", "CA", "MX"],
+  "about_url": null,
+  "channels": {
+    "hawaii": {
+      "enabled": false,
+      "label": "HAWAIʻI",
+      "name": "makana.fm Hawaiʻi",
+      "stream_url": "https://streaming.live365.com/a21805",
+      "regions": ["NA"]
+    },
+    "talk": {
+      "enabled": true,
+      "label": "TALK",
+      "name": "makana.fm Talk",
+      "stream_url": "https://radio.makana.fm/hls/makana.fm/live.m3u8",
+      "nowplaying_url": "https://radio.makana.fm/api/nowplaying/makana.fm",
+      "regions": ["*"]
+    }
+  },
+  "schedule": { "hawaii": [] }
+}
