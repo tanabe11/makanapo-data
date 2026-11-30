@@ -4,7 +4,7 @@
   "about_url": null,
   "channels": {
     "hawaii": {
-      "enabled": false,
+      "enabled": true,
       "label": "HAWAIʻI",
       "name": "makana.fm Hawaiʻi",
       "stream_url": "https://streaming.live365.com/a21805",
