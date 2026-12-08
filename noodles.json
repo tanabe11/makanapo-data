@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "kamukura-ramen-ala-moana-511544",
+    "name": "Kamukura Ramen",
+    "kind": "ramen",
+    "source_url": "https://www.kamukura-hawaii.com/location",
+    "neighborhood": "Ala Moana",
+    "address": "1450 Ala Moana Blvd, Honolulu, HI 96814",
+    "last_verified": "2026-12-08",
+    "status": "active",
+    "lat": 21.2923033,
+    "lng": -157.8464572
+  },
+  {
+    "id": "tanaka-saimin-iwilei-8d994c",
+    "name": "Tanaka Saimin",
+    "kind": "saimin",
+    "source_url": "https://tanakasaimin.com/",
+    "neighborhood": "Iwilei",
+    "address": "888 N Nimitz Hwy #103, Honolulu, HI 96817",
+    "last_verified": "2026-12-08",
+    "status": "active",
+    "lat": 21.3137343,
+    "lng": -157.8713422
+  },
+  {
+    "id": "sekiyas-restaurant-delicatessen-kaimuki-72fca0",
+    "name": "Sekiya's Restaurant & Delicatessen",
+    "kind": "saimin",
+    "source_url": "https://sekiyasrestaurant.com/",
+    "neighborhood": "Kaimuki",
+    "address": "2746 Kaimuki Avenue, Honolulu, HI, 96816",
+    "lat": 21.2874528,
+    "lng": -157.8152167,
+    "last_verified": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "kamitoku-ramen-kakaako-9e3159",
+    "name": "Kamitoku Ramen",
+    "kind": "ramen",
+    "source_url": "https://www.wardvillage.com/dining/restaurants-bars/kamitoku-ramen/",
+    "neighborhood": "Kakaako",
+    "address": "1170 Auahi St, Honolulu, HI 96814",
+    "last_verified": "2026-12-08",
+    "status": "active",
+    "lat": 21.2932854,
+    "lng": -157.8506647
+  },
+  {
+    "id": "noods-ramen-bar-kaneohe-624703",
+    "name": "Noods Ramen Bar",
+    "kind": "ramen",
+    "source_url": "https://www.windwardmall.com/stores/noods-ramen-bar/",
+    "neighborhood": "Kaneohe",
+    "address": "46-056 Kamehameha Hwy, Kaneohe, HI 96744",
+    "last_verified": "2026-12-08",
+    "status": "active",
+    "lat": 21.4199064,
+    "lng": -157.8045829
+  },
+  {
+    "id": "menya-le-nood-makiki-36aae9",
+    "name": "Menya Le Nood",
+    "kind": "ramen",
+    "source_url": "https://menyalenood.com/",
+    "neighborhood": "Makiki",
+    "address": "560 Pensacola St, Honolulu, HI, 96814",
+    "lat": 21.2947068,
+    "lng": -157.8482662,
+    "last_verified": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "momosan-ramen-sake-waikiki-1edeb4",
+    "name": "Momosan Ramen & Sake",
+    "kind": "ramen",
+    "source_url": "https://momosanramen.com/restaurants/waikiki/",
+    "neighborhood": "Waikiki",
+    "address": "2490 Kalakaua Ave, Honolulu, HI 96815",
+    "last_verified": "2026-12-08",
+    "status": "active",
+    "lat": 21.2746924,
+    "lng": -157.8232236
+  }
+]
