@@ -1,5 +1,17 @@
 [
   {
+    "id": "shiros-saimin-haven-aiea-9e1b6c",
+    "name": "Shiro's Saimin Haven",
+    "kind": "saimin",
+    "source_url": "https://waimalu.com/stores/shiros-saimin-haven/",
+    "neighborhood": "Aiea",
+    "address": "98-020 Kamehameha Hwy, Aiea, HI 96701",
+    "last_verified": "2026-12-09",
+    "status": "active",
+    "lat": 21.385766,
+    "lng": -157.9500308
+  },
+  {
     "id": "kamukura-ramen-ala-moana-511544",
     "name": "Kamukura Ramen",
     "kind": "ramen",
@@ -68,6 +80,18 @@
     "address": "560 Pensacola St, Honolulu, HI, 96814",
     "lat": 21.2947068,
     "lng": -157.8482662,
+    "last_verified": "2026-12-09",
+    "status": "active"
+  },
+  {
+    "id": "camado-ramen-tavern-waikiki-593514",
+    "name": "Camado Ramen Tavern",
+    "kind": "ramen",
+    "source_url": "https://www.camadoramentavern-waikiki.com",
+    "neighborhood": "Waikiki",
+    "address": "320 Lewers St, Honolulu, HI, 96815-2345",
+    "lat": 21.28082,
+    "lng": -157.82933,
     "last_verified": "2026-12-09",
     "status": "active"
   },
