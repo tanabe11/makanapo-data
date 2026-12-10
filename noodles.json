@@ -6,10 +6,22 @@
     "source_url": "https://waimalu.com/stores/shiros-saimin-haven/",
     "neighborhood": "Aiea",
     "address": "98-020 Kamehameha Hwy, Aiea, HI 96701",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active",
     "lat": 21.385766,
     "lng": -157.9500308
+  },
+  {
+    "id": "junpuu-ala-moana-a171ce",
+    "name": "Junpuu",
+    "kind": "ramen",
+    "source_url": "https://www.junpuuramen.com/about",
+    "neighborhood": "Ala Moana",
+    "address": "1010 S King St, Honolulu, HI 96814",
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "lat": 21.3018176,
+    "lng": -157.8485048
   },
   {
     "id": "kamukura-ramen-ala-moana-511544",
@@ -18,7 +30,7 @@
     "source_url": "https://www.kamukura-hawaii.com/location",
     "neighborhood": "Ala Moana",
     "address": "1450 Ala Moana Blvd, Honolulu, HI 96814",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active",
     "lat": 21.2923033,
     "lng": -157.8464572
@@ -30,10 +42,34 @@
     "source_url": "https://tanakasaimin.com/",
     "neighborhood": "Iwilei",
     "address": "888 N Nimitz Hwy #103, Honolulu, HI 96817",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active",
     "lat": 21.3137343,
     "lng": -157.8713422
+  },
+  {
+    "id": "the-broth-bar-kahala-512237",
+    "name": "The Broth Bar",
+    "kind": "ramen",
+    "source_url": "https://www.thebrothbarhi.com/",
+    "neighborhood": "Kahala",
+    "address": "4618 Kilauea Avenue 6, Honolulu, HI, 96816",
+    "lat": 21.275214,
+    "lng": -157.785457,
+    "last_verified": "2026-12-10",
+    "status": "active"
+  },
+  {
+    "id": "rai-rai-ramen-kailua-85e08e",
+    "name": "Rai Rai Ramen",
+    "kind": "ramen",
+    "source_url": "https://rairairamen.com/",
+    "neighborhood": "Kailua",
+    "address": "124 Oneawa Street, Kailua, HI, 96734",
+    "lat": 21.39676779276362,
+    "lng": -157.745226,
+    "last_verified": "2026-12-10",
+    "status": "active"
   },
   {
     "id": "sekiyas-restaurant-delicatessen-kaimuki-72fca0",
@@ -44,7 +80,7 @@
     "address": "2746 Kaimuki Avenue, Honolulu, HI, 96816",
     "lat": 21.2874528,
     "lng": -157.8152167,
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active"
   },
   {
@@ -54,7 +90,7 @@
     "source_url": "https://www.wardvillage.com/dining/restaurants-bars/kamitoku-ramen/",
     "neighborhood": "Kakaako",
     "address": "1170 Auahi St, Honolulu, HI 96814",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active",
     "lat": 21.2932854,
     "lng": -157.8506647
@@ -66,10 +102,22 @@
     "source_url": "https://www.windwardmall.com/stores/noods-ramen-bar/",
     "neighborhood": "Kaneohe",
     "address": "46-056 Kamehameha Hwy, Kaneohe, HI 96744",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active",
     "lat": 21.4199064,
     "lng": -157.8045829
+  },
+  {
+    "id": "mensho-kapolei-60ca08",
+    "name": "Mensho",
+    "kind": "ramen",
+    "source_url": "https://mensho.com/location/mensho-kapolei/",
+    "neighborhood": "Kapolei",
+    "address": "91-5431 Kapolei Pkwy, Kapolei, HI 96707",
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "lat": 21.3337046,
+    "lng": -158.0518746
   },
   {
     "id": "menya-le-nood-makiki-36aae9",
@@ -80,8 +128,32 @@
     "address": "560 Pensacola St, Honolulu, HI, 96814",
     "lat": 21.2947068,
     "lng": -157.8482662,
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active"
+  },
+  {
+    "id": "hoya-grill-ramen-pearl-city-ea60c2",
+    "name": "HoYa Grill & Ramen",
+    "kind": "ramen",
+    "source_url": "https://www.hoyagrillramen.com/",
+    "neighborhood": "Pearl City",
+    "address": "98-1258 Kaahumanu St, Pearl City, HI 96782",
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "lat": 21.3893654,
+    "lng": -157.9542875
+  },
+  {
+    "id": "baikohken-waikiki-f890ee",
+    "name": "Baikohken",
+    "kind": "ramen",
+    "source_url": "https://stixasia.com/baikohken/",
+    "neighborhood": "Waikiki",
+    "address": "2250 Kalakaua Ave, Honolulu, HI 96815",
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "lat": 21.2788948,
+    "lng": -157.8280171
   },
   {
     "id": "camado-ramen-tavern-waikiki-593514",
@@ -92,7 +164,7 @@
     "address": "320 Lewers St, Honolulu, HI, 96815-2345",
     "lat": 21.28082,
     "lng": -157.82933,
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active"
   },
   {
@@ -102,9 +174,21 @@
     "source_url": "https://momosanramen.com/restaurants/waikiki/",
     "neighborhood": "Waikiki",
     "address": "2490 Kalakaua Ave, Honolulu, HI 96815",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-10",
     "status": "active",
     "lat": 21.2746924,
     "lng": -157.8232236
+  },
+  {
+    "id": "ramen-bario-waikiki-6184ce",
+    "name": "Ramen Bario",
+    "kind": "ramen",
+    "source_url": "https://stixasia.com/ramen-bario/",
+    "neighborhood": "Waikiki",
+    "address": "2250 Kalakaua Ave, Honolulu, HI 96815",
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "lat": 21.2788948,
+    "lng": -157.8280171
   }
 ]
