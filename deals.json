@@ -5,7 +5,7 @@
     "category": "service",
     "subcategory": "fitness",
     "discount": "3 free trial classes (kamaaina offer)",
-    "conditions": "show valid Hawaii state ID; text the word FREE to 808-542-9597 to redeem",
+    "conditions": "new members and Oahu residents only; show valid Hawaii state ID; text the word FREE to 808-542-9597 to redeem",
     "redemption": "code",
     "requires_id": true,
     "code": "FREE",
@@ -14,8 +14,9 @@
     "lng": -157.8434,
     "neighborhood": "Ala Moana",
     "source_url": "https://www.alamoanacenter.com/en/shopping/kamaainadiscounts/",
-    "last_verified": "2026-06-21",
-    "status": "active"
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "valid_until": "2026-12-31"
   },
   {
     "id": "buffet-hyatt-waikiki-f818e7",
@@ -33,7 +34,7 @@
     "neighborhood": "Waikiki",
     "hours": "Daily 17:00-21:30",
     "source_url": "https://www.buffetathyatt.com/team-member/is-there-a-kamaaina-discount/",
-    "last_verified": "2026-06-21",
+    "last_verified": "2026-12-10",
     "status": "active"
   },
   {
@@ -50,7 +51,7 @@
     "neighborhood": "Kakaako",
     "hours": "Happy hour Mon-Fri 16:00-18:00 and 21:00-close",
     "source_url": "https://dorakusushi.com/kakaako/",
-    "last_verified": "2026-06-21",
+    "last_verified": "2026-12-10",
     "status": "active"
   },
   {
@@ -86,7 +87,7 @@
     "lng": -157.8517,
     "neighborhood": "Kakaako",
     "source_url": "https://bestoahumassage.com/massage-deals/",
-    "last_verified": "2026-06-21",
+    "last_verified": "2026-12-10",
     "status": "active"
   },
   {
@@ -104,8 +105,9 @@
     "lng": -157.8434,
     "neighborhood": "Ala Moana",
     "source_url": "https://www.alamoanacenter.com/en/shopping/kamaainadiscounts/",
-    "last_verified": "2026-06-21",
-    "status": "active"
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "valid_until": "2026-12-31"
   },
   {
     "id": "mani-pedi-spa-ala-moana-2d1085",
@@ -122,8 +124,9 @@
     "lng": -157.8434,
     "neighborhood": "Ala Moana",
     "source_url": "https://www.alamoanacenter.com/en/shopping/kamaainadiscounts/",
-    "last_verified": "2026-06-21",
-    "status": "active"
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "valid_until": "2026-12-31"
   },
   {
     "id": "moana-lani-spa-2999dd",
@@ -157,7 +160,7 @@
     "neighborhood": "Kakaako",
     "hours": "Happy hour daily 15:00-17:30 and 21:00-23:00",
     "source_url": "https://www.mokukitchen.com/templates/visit.html",
-    "last_verified": "2026-06-21",
+    "last_verified": "2026-12-10",
     "status": "active"
   },
   {
@@ -205,8 +208,9 @@
     "lng": -157.8434,
     "neighborhood": "Ala Moana",
     "source_url": "https://www.alamoanacenter.com/en/shopping/kamaainadiscounts/",
-    "last_verified": "2026-06-21",
-    "status": "active"
+    "last_verified": "2026-12-10",
+    "status": "active",
+    "valid_until": "2026-12-31"
   },
   {
     "id": "tommy-bahama-restaurant-bar-waikiki-95bbca",
@@ -238,7 +242,7 @@
     "neighborhood": "Kakaako",
     "hours": "Happy hour 16:30-18:00 (dinner service Thu-Sat lunch 11:00-14:00; daily dinner 16:30-22:00, last seating 20:30; closed Sun)",
     "source_url": "https://www.veinatkakaako.com/",
-    "last_verified": "2026-06-21",
+    "last_verified": "2026-12-10",
     "status": "active"
   },
   {
@@ -546,9 +550,7 @@
     "last_verified": "2026-12-10",
     "subcategory": "happy_hour",
     "neighborhood": "Ala Moana",
-    "address": "1765 Ala Moana Boulevard, Honolulu, Hawaii, 96815",
-    "lat": 21.2852752,
-    "lng": -157.8397623,
+    "address": "1765 Ala Moana Boulevard, Honolulu, HI 96815",
     "hours": "3:30pm - 6:00pm",
     "discount": "happy hour specials",
     "status": "active"
@@ -897,17 +899,17 @@
     "status": "active"
   },
   {
-    "id": "mai-tai-bar-ala-moana-e0ed57",
+    "id": "mai-tai-bar-ala-moana-a714cd",
     "name": "Mai Tai Bar",
     "category": "food",
-    "source_url": "https://www.maitaishawaii.com/",
+    "source_url": "https://www.maitaishawaii.com/ala-moana/",
     "last_verified": "2026-12-10",
     "subcategory": "happy_hour",
     "neighborhood": "Ala Moana",
     "address": "1450 Ala Moana Blvd Ste 3247, Honolulu, HI, 96814",
     "lat": 21.29115,
     "lng": -157.84354,
-    "hours": "Daily 11am - 12:30am",
+    "hours": "Daily 3:00 pm-7:00 pm",
     "discount": "happy hour specials",
     "status": "active"
   },
@@ -1052,16 +1054,16 @@
     "lng": -157.8634757
   },
   {
-    "id": "bar-35-chinatown-1450cd",
+    "id": "bar-35-chinatown-2aa8e6",
     "name": "Bar 35",
     "category": "food",
-    "source_url": "https://www.bar35hawaii.com/",
+    "source_url": "https://www.bar35hawaii.com/menu",
     "last_verified": "2026-12-10",
     "subcategory": "happy_hour",
     "neighborhood": "Chinatown",
     "address": "35 N HOTEL STREET, HONOLULU, HI 96817",
-    "hours": "Thursday & Friday 4pm-2am",
-    "discount": "happy hour specials",
+    "hours": "Thursday/Friday 4pm-8pm",
+    "discount": "$2 off Select 12-16oz. Bottled & Canned beers",
     "status": "active",
     "lat": 21.311453,
     "lng": -157.8624324
