@@ -937,16 +937,6 @@
     "status": "unverified"
   },
   {
-    "id": "eating-house-1849-waikiki-d7b28e",
-    "name": "Eating House 1849",
-    "category": "food",
-    "source_url": "https://www.royyamaguchi.com/eatinghouse1849-waikiki",
-    "last_verified": "2026-12-12",
-    "subcategory": "happy_hour",
-    "neighborhood": "Waikiki",
-    "status": "unverified"
-  },
-  {
     "id": "tikis-grill-bar-waikiki-67b9dd",
     "name": "Tiki's Grill & Bar",
     "category": "food",
