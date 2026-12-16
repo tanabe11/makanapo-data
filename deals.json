@@ -653,8 +653,7 @@
     "last_verified": "2026-12-15",
     "subcategory": "cafe",
     "neighborhood": "Waikiki",
-    "discount": "50% OFF MATCHA • FREE SHIPPING OVER",
-    "status": "active",
+    "status": "unverified",
     "lat": 21.2783485,
     "lng": -157.8286924
   },
@@ -812,6 +811,7 @@
     "neighborhood": "Waikiki",
     "hours": "Daily 5:00 PM–6:30 PM",
     "discount": "happy hour specials",
+    "valid_until": "2026-12-25",
     "status": "active",
     "lat": 21.2805377,
     "lng": -157.8278334
